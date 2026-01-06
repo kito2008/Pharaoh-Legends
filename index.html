@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pharaoh Legends – دعم اللعبة</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="overlay"></div>
+
+  <div class="container">
+
+    <h1 class="title">🏺 دعم تطوير Pharaoh Legends</h1>
+
+    <p class="subtitle">
+      نحن نعمل على تطوير لعبة MOBA قوية مستوحاة من الحضارة الفرعونية.  
+      دعمك يساعدنا في البرمجة، الجرافيك، والصوتيات.
+    </p>
+
+    <!-- شريط التقدم -->
+    <h2>تقدم الدعم</h2>
+    <div class="progress-box">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <p id="progressText">0 من 500,000 جنيه</p>
+
+    <!-- طرق الدعم -->
+    <h2>طرق الدعم</h2>
+    <div class="support-methods">
+      <a href="#" class="btn" id="vodafoneBtn">📱 Vodafone Cash</a>
+    </div>
+
+    <!-- فورم فودافون -->
+    <div id="vodafoneForm" class="vodafone-form hidden">
+
+      <h3>اختر رقم فودافون كاش:</h3>
+      <select id="vodafoneNumber">
+        <option value="" disabled selected>اختر رقم</option>
+        <option value="01050586444">01050586444</option>
+      </select>
+
+      <h3>المبلغ بالجنيه:</h3>
+      <input type="number" id="vodafoneAmount" placeholder="مثلاً 1000">
+
+      <h3>صورة الإيصال:</h3>
+      <input type="file" id="receipt" accept="image/*">
+
+      <h3>رقم هاتفك:</h3>
+      <input type="text" id="userPhone" placeholder="01xxxxxxxxx">
+
+      <p class="note">
+        ⚠️ سيتم التأكد من مبلغ الدعم بعد 5 دقائق وإضافته تلقائيًا إلى الموقع.
+      </p>
+
+      <button class="btn" id="submitVodafone">تأكيد الدفع</button>
+    </div>
+
+    <!-- شرح اللعبة المبدئي -->
+    <div class="game-guide">
+      <h2>📖 شرح Pharaoh Legends</h2>
+      <p>
+        Pharaoh Legends هي لعبة قتالية بنظام MOBA مستوحاة من الحضارات القديمة،  
+        تجمع بين المواجهات الجماعية السريعة والتكتيك العميق داخل خريطة فريدة بنظام نصف RPG.
+      </p>
+      <p>
+        <strong>أنظمة اللعب:</strong><br>
+        - نظام رفع التصنيف: مباريات تنافسية لرفع ترتيب اللاعبين.<br>
+        - النظام الكلاسيكي (التدريب): تجربة الأبطال وفهم أسلوب اللعب.<br>
+        - نظام نصف RPG: خريطة مستقلة مع تطوير وتحديات إضافية.
+      </p>
+      <p>
+        <strong>الأبطال والفئات:</strong><br>
+        - الهجوم السريع: Remus، Zayros، Anhur<br>
+        - الضرر العالي: Raigon، Kharos، Setekh<br>
+        - الدفاع والتحمّل: Amunet، Khepri، Amunkar<br>
+        - الدعم والمساندة: Isira، Lyxis، Thyros<br>
+        - التحكم والتكتيك: Nefyra، Ophion، Mekron<br>
+        - الظلال والكمائن: Bastor، Zeraph، Nyxar
+      </p>
+      <p>
+        <strong>مستقبل اللعبة:</strong><br>
+        إضافة أبطال جدد، تحسينات على خريطة نصف RPG، قصص تفصيلية لكل بطل، وتحديثات مستمرة على التوازن والتصنيف.
+      </p>
+    </div>
+
+    <p class="thank-you">
+      شكرًا لدعمكم ❤️ أنتم جزء من صناعة اللعبة
+    </p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
